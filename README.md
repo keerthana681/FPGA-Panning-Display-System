@@ -58,10 +58,7 @@ The design was synthesized and implemented with all user-specified timing constr
 | Synthesis | 6.970 ns | 0.118 ns |
 | Implementation | **7.115 ns** | 0.138 ns |
  
-## Design Notes
- 
-- Letter encoding was reduced from 5 bits to 4 bits after determining that only the specific letters needed for the four dessert names required encoding, rather than the full alphabet.
-- The rising-edge detector was reworked to emit a pulse only on the true rising edge of its input, rather than pulsing at the rate of an internally-instantiated slow clock, which had been causing timing errors in the panning logic.
+
 ## Team
  
 Built by Keerthana Mangalpally and Sanvi Kumpatla for ECE316 at UT Austin.
